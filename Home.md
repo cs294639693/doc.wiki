@@ -1,0 +1,2 @@
+Hadoop是一个由Apache基金会所开发的分布式系统基础架构。
+http://baike.baidu.com/link?url=wv-PVXSE0jvvwTBhf8pzwDb1rBmmFq5mb2sXbtZYURFkZNObRpQYyRO5pnTsI8bjqS2HyLj00ZokdQWUqvB1Yq
